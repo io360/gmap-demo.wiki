@@ -1,7 +1,7 @@
-The repository is a collection of links from CASA seminar: Katerina Skroumpelou, Narwhal Technologies.
+The repository is a demo link from CASA seminar: Katerina Skroumpelou, Narwhal Technologies.
 
-[@psybercity](https://twitter.com/psybercity)
+Kataerina's twitter [@psybercity](https://twitter.com/psybercity)
 
-[psyber.city](https://psyber.city)
+Home [psyber.city](https://psyber.city)
 
-[CASA Presentation](https://bit.ly/kat-casa-map)
+Seminar Slide [CASA Presentation](https://bit.ly/kat-casa-map)
