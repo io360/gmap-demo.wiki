@@ -1,4 +1,4 @@
-[Twitter link](https://twitter.com/psybercity)
+[@psybercity](https://twitter.com/psybercity)
 
 [psyber.city](https://psyber.city)
 
